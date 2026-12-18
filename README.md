@@ -1,24 +1,24 @@
-<h1 align="center">Hi 👋, I'm Saleem Shahzad</h1>
-<h3 align="center">An Electrical Engineer passionate about AI ,Machine Learning, Deep Learning, Computer Vision and Programming.</h3>
+# Saleem Shahzad
+**Embedded Systems & Hardware Design Engineer · Pakistan**
 
-- 🔭 I’m currently working on **Python Projects**
+I turn breadboard prototypes into custom PCBs and write the firmware that runs them. If you have an ESP32 prototype on your bench, I can help you move from jumper wires to a board you can send to a manufacturer.
 
-- 🌱 I’m currently learning **Programming ,AI ,ML,DL,CV**
+[View my portfolio](https://saleem-shahzad.vercel.app/) · [Discuss a project](https://saleem-shahzad.vercel.app/#contact) · [Email me](mailto:saleemwork123@gmail.com)
 
-- 👯 I’m looking to collaborate on **Programming Projects**
+## Selected hardware projects
 
-- 🤝 I’m looking for help with **Any thing**
+| Project | Design focus |
+| --- | --- |
+| [ESP32 home automation board](https://saleem-shahzad.vercel.app/projects/3) | Wi-Fi appliance control with relay switching and separate layout areas for logic and high-current circuitry. |
+| [Servo motor tester](https://saleem-shahzad.vercel.app/projects/2) | A compact board with a knob that adjusts servo position by varying the PWM pulse width. |
+| [Transformerless power supply](https://saleem-shahzad.vercel.app/projects/1) | A compact power supply layout for low-power embedded devices. |
 
-- 💬 Ask me about **Anything**
+## How I can help
 
-- 📫 How to reach me **saleemwork123@gmail.com**
+- **PCB design** — Schematics, multilayer layout and design reviews in KiCad and Altium Designer. Deliverables include editable design files, Gerbers and a bill of materials.
+- **Firmware** — C and C++ development for ESP32, STM32 and nRF52, including sensor integration and debugging over SPI, I²C and UART.
+- **Connected devices** — Wi-Fi, Bluetooth Low Energy and LoRa integration for monitoring and control.
 
-- ⚡ Fun fact **I love learning**
+## Working together
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://kaggle.com/https://www.kaggle.com/saleemdata" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="https://www.kaggle.com/saleemdata" height="30" width="40" /></a>
-</p>
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+[Send me a project brief](https://saleem-shahzad.vercel.app/#contact) with what your device should do, what already works and where you're stuck. A sketch, schematic or photo of your prototype is a useful starting point.
